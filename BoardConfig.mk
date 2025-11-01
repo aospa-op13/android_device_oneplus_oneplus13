@@ -15,7 +15,7 @@ DEVICE_PATH := device/oneplus/oneplus13
 TARGET_OTA_ASSERT_DEVICE := OnePlus13
 
 # Display
-TARGET_SCREEN_DENSITY := 640
+TARGET_SCREEN_DENSITY := 560
 
 # Properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop
