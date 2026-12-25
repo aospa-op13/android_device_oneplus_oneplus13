@@ -6,6 +6,6 @@
 <resources>
 
     <!-- Fingerprint from stock ROM -->
-    <string name="stock_fingerprint" translatable="false">OnePlus/CPH2649IN/OP5D55L1:17/CP2A.260605.016/V.R4T3.3c2f68a-1536804-1545cf6:user/release-keys</string>
+    <string name="stock_fingerprint" translatable="false">OnePlus/CPH2653EEA/OP5D55L1:17/CP2A.260605.016/V.R4T3.456e089-1df6ee4-1df6c34:user/release-keys</string>
 
 </resources>
